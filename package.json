@@ -1,0 +1,53 @@
+{
+  "name": "korean-debarred-company",
+  "version": "1.0.0",
+  "description": "거래·계약 전에 부정당제재(입찰 참가 제한) 업체인지 확인하는 Node.js 라이브러리 | Check whether a Korean company is on the debarment (bid restriction) list before contracting.",
+  "keywords": [
+    "korean",
+    "korea",
+    "debarred-company",
+    "debarment",
+    "bid-restriction",
+    "부정당업자",
+    "부정당제재",
+    "입찰참가제한",
+    "업체조회",
+    "거래처검증",
+    "협력사검증",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/debarred_company?utm_source=npm&utm_medium=lib&utm_campaign=korean-debarred-company",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-debarred-company.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-debarred-company/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
