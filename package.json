@@ -1,6 +1,6 @@
 {
   "name": "korean-debarred-company",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "거래·계약 전에 부정당제재(입찰 참가 제한) 업체인지 확인하는 Node.js 라이브러리 | Check whether a Korean company is on the debarment (bid restriction) list before contracting.",
   "keywords": [
     "korean",
